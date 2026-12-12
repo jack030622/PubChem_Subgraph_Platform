@@ -17,10 +17,10 @@ Task files are the source of truth for status and evidence. Keep this index sync
 | [T011](T011-assay-conditioned-retrieval-and-cluster-evaluation.md) | Assay-conditioned search and cluster evaluation | T004, T005, T007 | todo |
 | [T010](T010-measured-scale-expansion.md) | Measured scale expansion | T005, T007, T011 | todo |
 | [T012](T012-assay-selection-task-framing.md) | Assay-selection task and pilot decision brief | T000 | todo |
+| [T014](T014-pilot.md) | ChEMBL transfer side experiment | T000 | in_progress |
 
 The first baseline milestone is T001-T003 plus T005-T007: phase-1 masked known-molecule/known-assay edges, then phase-2 unseen molecules on known assays, with Morgan and BRICS retrieval/GBA. T004 supplies assay-specific SSM/BRICS mappings; T011 tests the central cross-assay retrieval and clustering hypothesis. Phase-3 new-assay transfer is deferred until support-label budgets are specified. T008-T009 remain secondary GS-Meta transfer tests. T010 is measured expansion, not permission to launch an unbounded download or training job.
 
 Task changes must record acceptance evidence. Planned dependencies, licenses, snapshots and budgets remain explicit unresolved implementation work. No scientific experiment is complete at scaffold creation.
 
 T012 is a bounded research/design task suitable for the local-notebook agent while T001 implementation is handled on a separate branch. T012 may recommend a protocol change but does not silently amend the accepted ADR or the phase-1/phase-2 contracts. Coordinate shared-file edits using [the two-agent workflow](../docs/agent-workflow.md).
-| [T014](T014-pilot.md) | ChEMBL transfer side experiment | T000 | in_progress |
