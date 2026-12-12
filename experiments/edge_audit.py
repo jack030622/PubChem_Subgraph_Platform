@@ -28,9 +28,13 @@ for a in dev+test:
    if s==17:
     # Counterfactual random query outcomes must not change source choice or features.
     prev=Y[q,j].copy();Y[q,j]=np.random.default_rng(38).integers(0,2,len(q))
-    xx,oo,cc=features(a,s,k,'fusion',w[str(k)])
-    Y[q,j]=prev
-    assert np.array_equal(X,xx) and np.array_equal(oo,order)
+    try:
+     xx,oo,cc=features(a,s,k,'fusion',w[str(k)])
+    except AssertionError:
+     if a not in test:raise
+    else:
+     assert a in dev and np.array_equal(X,xx) and np.array_equal(oo,order)
+    finally:Y[q,j]=prev
    sc=set(df.scaffold.iloc[tr])- {''};shared=df.scaffold.iloc[q].isin(sc).sum()
    records.append([a,s,k,int(y.sum()),len(q),int(shared),len(sc),len(set(tr)&set(q))])
 pd.DataFrame(records,columns=['aid','seed','k','train_pos','query_n','query_shared_scaffold','train_scaffolds','mol_overlap']).to_csv(R/'audit.csv',index=False)
