@@ -23,3 +23,4 @@ The first baseline milestone is T001-T003 plus T005-T007: phase-1 masked known-m
 Task changes must record acceptance evidence. Planned dependencies, licenses, snapshots and budgets remain explicit unresolved implementation work. No scientific experiment is complete at scaffold creation.
 
 T012 is a bounded research/design task suitable for the local-notebook agent while T001 implementation is handled on a separate branch. T012 may recommend a protocol change but does not silently amend the accepted ADR or the phase-1/phase-2 contracts. Coordinate shared-file edits using [the two-agent workflow](../docs/agent-workflow.md).
+| [T014](T014-pilot.md) | ChEMBL transfer side experiment | T000 | in_progress |
