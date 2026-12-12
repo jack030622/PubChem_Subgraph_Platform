@@ -43,4 +43,3 @@ SNAPSHOT은 서버의 원래 실행 루트 또는 원본 페이지가 포함된 
 * results.csv에는 seed별 AP, ROC, hits20, 소요 시간, 선택 목록이 있다. assay.csv는 seed 평균, macro.csv는 assay 평균이다. sd는 각각 유효 seed 또는 유효 assay 간 표본 표준편차다. 단일 클래스 query의 AP와 ROC는 빈칸이다. 단일 클래스 LR은 상수 점수를 사용한다. top 20 동점은 표준 SMILES 오름차순이다.
 * paired.csv는 seed별 차이이며 deltas.csv는 assay별 차이다. same_sources는 같은 source ID 집합의 횟수다. 동일 집합이라도 순서와 미니배치가 다를 수 있다. runtime_s는 학습·예측 시간, select_s는 후보 순위화 시간이다. 사전 계산한 TRAK 비용은 로그와 보고서에 따로 기록한다.
 * manifest.json은 서버 전체 실행의 shard 해시와 완료 상태다. 요약 배포본에는 체크포인트와 중간 텐서가 빠지므로 그 파일들의 검증은 서버 원본에서 수행한다. 제한된 AssayMatch-local은 저자의 MIT 라이선스 코드와 별도 TRAK 포크를 사용한다. 학습된 공개 점수와 체크포인트를 재사용하지 않았다.
-
