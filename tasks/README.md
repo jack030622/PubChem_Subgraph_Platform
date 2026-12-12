@@ -18,6 +18,7 @@ Task files are the source of truth for status and evidence. Keep this index sync
 | [T010](T010-measured-scale-expansion.md) | Measured scale expansion | T005, T007, T011 | todo |
 | [T012](T012-assay-selection-task-framing.md) | Assay-selection task and pilot decision brief | T000 | todo |
 | [T014](T014-pilot.md) | ChEMBL transfer side experiment | T000 | done |
+| [T015](T015-edge.md) | Masked edge study | T014 | in_progress |
 
 The first baseline milestone is T001-T003 plus T005-T007: phase-1 masked known-molecule/known-assay edges, then phase-2 unseen molecules on known assays, with Morgan and BRICS retrieval/GBA. T004 supplies assay-specific SSM/BRICS mappings; T011 tests the central cross-assay retrieval and clustering hypothesis. Phase-3 new-assay transfer is deferred until support-label budgets are specified. T008-T009 remain secondary GS-Meta transfer tests. T010 is measured expansion, not permission to launch an unbounded download or training job.
 
