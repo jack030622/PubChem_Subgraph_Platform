@@ -1,6 +1,6 @@
 # T013 Research literature, priorities, and hypotheses
 
-Status: in_progress
+Status: done
 Owner: local-notebook agent
 Branch: `agent/local/T013-research-summary`
 Dependencies: T000
@@ -52,5 +52,18 @@ and citations to a GitHub task branch and retain the same documents locally.
   observation/candidate budgets, splits, metrics and method architecture. No new
   experiment or performance gain is claimed. The earlier conference discussion
   did not select a submission venue, so no venue/deadline is adopted here.
-- Commit and remote publication evidence will be recorded after publication of
-  this documentation on the task branch; no merge to `main` is authorized.
+- Deliverable commit: `c018819a9d704e111820b2733b0490f1e205c812`
+  (`T013: document reviewed literature and research hypotheses`). This Evidence
+  update is a separate follow-up commit.
+- Publication: task branch pushed and its remote SHA verified through the GitHub
+  connector. [Draft PR #1](https://github.com/jack030622/PubChem_Subgraph_Platform/pull/1)
+  provides a reviewable diff. Remote `main` remains at the recorded base; no merge.
+- The first push was rejected by automated approval review based on the older
+  no-push instruction. After presenting the user's newer explicit GitHub request
+  and the nine-file Markdown-only scope, the same publication was approved.
+  A per-command `safe.directory` list for the two project paths addressed the
+  sandbox/user ownership mismatch; no global Git setting or file permission changed.
+- Git identity was missing in this environment. Commits use the existing T012
+  agent identity via per-command options, without changing user/global Git config.
+- Next action: researcher/mentor review of the documented hypotheses and the open
+  protocol choices; implementation ownership remains with the respective tasks.
