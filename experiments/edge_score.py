@@ -13,6 +13,8 @@ def main():
  assert lock['split']==sha(R/'split.json') and lock['visible']==sha(R/'visible.npy') and lock['weights']==sha(R/'weights.json')
  assert sha(R/'truth.npz')=='6f5b8ab91dc1846e208629a403852d8137cf1c26019f802eaace34c928954777'
  for name,h in lock['predictions'].items():assert sha(R/'frozen'/name)==h
+ auxlock=json.loads((R/'aux_frozen.json').read_text())
+ for name,h in auxlock['predictions'].items():assert sha(R/'pred'/name)==h
  truth=np.load(R/'truth.npz')
  rows=[];exposure=pd.read_csv(R/'exposure.csv').set_index(['aid','seed','k','method'])
  for k in (4096,32768):
@@ -32,6 +34,23 @@ def main():
       x=exposure.loc[(a,s,k,sel)]
       ap,roc,h,ef=metrics(y,o[model],q)
       rows.append(dict(aid=a,seed=s,k=k,model=model,selector=sel,train_pos=int(yt.sum()),query_n=len(y),query_pos=int(y.sum()),prevalence=y.mean(),source_values=int(x.source_n),AP=ap,ROC=roc,hits20=h,EF1=ef))
+ auxrows=[]
+ for k in (4096,32768):
+  for a in test:
+   j=lock[str(k)]['mpnn']
+   for s in auxlock['seeds'][str(k)]:
+    tr,q,yt=fold(a,s,k)
+    for method in ['target']+auxlock['methods']:
+     p=path(a,s,k,method,'mpnn' if method=='target' else 'aux')
+     assert p.name in auxlock['predictions']
+     with np.load(p) as o:
+      assert np.array_equal(o['query'],q)
+      ap,roc,h,ef=metrics(truth[str(a)],o['pred'][j],q)
+      auxrows.append(dict(k=k,aid=a,seed=s,method=method,epoch=int(o['epochs'][j]),AP=ap,ROC=roc,hits20=h,EF1=ef,seconds=float(o['seconds']),train_source=0 if method=='target' else int(o['counts'].sum()),query_source=0))
+ aux=pd.DataFrame(auxrows)
+ if len(aux):
+  aux.to_csv(R/'aux_scores.csv',index=False)
+  aux.groupby(['k','method'])[['AP','ROC','hits20','EF1']].mean().to_csv(R/'aux_macro.csv')
  df=pd.DataFrame(rows)
  assert df.groupby(['aid','model','k']).size().min()>=1
  df.to_csv(R/'scores.csv',index=False)
