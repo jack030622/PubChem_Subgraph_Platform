@@ -67,4 +67,3 @@ function show(){
 fill('group',Object.keys(settings),'lr');el('group').onchange=change;el('budget').onchange=pick;for(let id of ['ref','metric','mode'])el(id).onchange=show;change();
 </script></html>"""
 (R/'Compare.html').write_text(html.replace('DATA_HERE',all_scores.to_json(orient='records')).replace('NAMES_HERE',json.dumps(names).replace('<','\\u003c')))
-

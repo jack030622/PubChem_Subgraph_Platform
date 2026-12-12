@@ -21,4 +21,3 @@ with zipfile.ZipFile(R/'T015.tmp','w',compression=zipfile.ZIP_DEFLATED) as out:
 with zipfile.ZipFile(R/'T015.tmp') as z:assert z.testzip() is None
 (R/'T015.tmp').replace(R/'T015.zip')
 print(len(files),sha(R/'T015.zip'))
-
