@@ -1,0 +1,1 @@
+EGFR preflight exclusion before fitting: ambiguous assay descriptions including TBD, mixed variants, viability or proliferation and overlapping test readout families listed in split.py. Test IDs and reservations unchanged. Initial role table retained outside final snapshot.

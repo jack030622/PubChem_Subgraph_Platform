@@ -30,6 +30,10 @@ for a,r in eligible.iterrows():
   elif re.search('testosterone|benzyloxy4trifluoro|benzyloxytrifluoro|bfc|midazolam',norm(r.text)):m.loc[a,'role']='protocol_excluded';continue
   else:role='source'
  else:
+  if re.search('tbd|t790m|l858r|c797s|mutant|mutation|variant|del19|exon|different egfr enzyme form|viability|proliferative',r.text,flags=re.I):
+   m.loc[a,'role']='ambiguous_protocol';continue
+  if len(targets)==3 and re.search('kinease|kit green|phosphotransfer|trfret|timeresolvedfluorescence|hotspot|radiomet|radioact|33p|32p|polyglu|glutamicacidtyrosine|tyrosineglutamicacid',norm(r.text)):
+   m.loc[a,'role']='protocol_excluded';continue
   role='test' if len(targets)<3 else 'dev' if len(dev)<2 else 'source'
   if role!='source' and r.n<36:role='source'
  if role=='source' and len(src)>=48:m.loc[a,'role']='candidate_cap';continue
