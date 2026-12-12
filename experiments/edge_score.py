@@ -15,7 +15,10 @@ def main():
  for name,h in lock['predictions'].items():assert sha(R/'frozen'/name)==h
  auxlock=json.loads((R/'aux_frozen.json').read_text())
  for name,h in auxlock['predictions'].items():assert sha(R/'pred'/name)==h
+ import edge_extra_score as extra
+ extra_config=extra.verify()
  truth=np.load(R/'truth.npz')
+ extra.score(truth,extra_config,lock,metrics)
  rows=[];exposure=pd.read_csv(R/'exposure.csv').set_index(['aid','seed','k','method'])
  for k in (4096,32768):
   for a in test:
