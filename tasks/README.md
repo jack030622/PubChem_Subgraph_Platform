@@ -16,7 +16,7 @@ Task files are the source of truth for status and evidence. Keep this index sync
 | [T009](T009-controlled-structural-prior-ablations.md) | Controlled structural prior ablations | T008, T007 | todo |
 | [T011](T011-assay-conditioned-retrieval-and-cluster-evaluation.md) | Assay-conditioned search and cluster evaluation | T004, T005, T007 | todo |
 | [T010](T010-measured-scale-expansion.md) | Measured scale expansion | T005, T007, T011 | todo |
-| [T012](T012-assay-selection-task-framing.md) | Assay-selection task and pilot decision brief | T000 | todo |
+| [T012](T012-assay-selection-task-framing.md) | Assay-selection task and pilot decision brief | T000 | done |
 | [T013](T013-research-summary-and-hypotheses.md) | Reviewed literature and current research goals/hypotheses | T000 | done |
 
 The first baseline milestone is T001-T003 plus T005-T007: phase-1 masked known-molecule/known-assay edges, then phase-2 unseen molecules on known assays, with Morgan and BRICS retrieval/GBA. T004 supplies assay-specific SSM/BRICS mappings; T011 tests the central cross-assay retrieval and clustering hypothesis. Phase-3 new-assay transfer is deferred until support-label budgets are specified. T008-T009 remain secondary GS-Meta transfer tests. T010 is measured expansion, not permission to launch an unbounded download or training job.
