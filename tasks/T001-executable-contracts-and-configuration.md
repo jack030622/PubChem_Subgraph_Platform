@@ -1,7 +1,8 @@
 # T001 Executable contracts and configuration
 
-Status: todo
-Owner: unassigned
+Status: done
+Owner: GPU3
+Branch: agent/gpu/T001-contracts
 Dependencies: T000
 
 ## Goal and deliverables
@@ -19,4 +20,7 @@ Before freezing schemas, register a compact pilot protocol: selected AIDs, outco
 
 ## Evidence
 
-Not started. Add validation commands, outcomes, artifact IDs, and limitations before marking done.
+- Registered the bounded integration profile in [the pilot protocol](../docs/specifications/T001-bounded-benchmark.md), with exact AIDs and pinned input hashes.
+- Implemented strict pilot configuration, record validators, complete manifests, resolved output roots, and cache input identity.
+- Generated requirements-platform.lock and installed it with hash verification in a fresh CPython 3.11 environment.
+- Scaffold and six contract tests passed. Split and structure coverage are measured during subsequent stages.

@@ -1,0 +1,13 @@
+# Bounded PCBA protocol for the platform integration
+
+Use [the registered config](../../configs/datasets/pcba-bounded-v1.json) for a reproducibility and integration benchmark. This uses the existing PCBA binary export and frozen PubChem assay summaries from T015. The original benchmark, pilot code and evaluated T015 query sets are retained. Treat this profile as previously inspected data.
+
+Use AIDs 504332 and 504339 as evaluation targets. The T015 source census had 296,573 and 355,176 observed rows, with 30,456 and 16,779 positives respectively. Source AIDs 485297, 485313 and 504444 supply other observed edges. The final split audit must confirm class coverage and scaffold disjointness after standardization. The sources and targets here are distinct AIDs. A campaign-independent or prospective claim requires an additional audit and evaluation.
+
+Select up to ten thousand raw rows by the smallest deterministic SHA-256 priorities over row ordinals and seed, among rows with an observed target and at least one observed source. Preserve original raw rows and provenance. Valid binary observations are active or inactive. Blank is unmeasured. Exclude discordant repeated outcomes from the binary view while retaining those source records. Standardization uses RDKit FragmentParent, uncharging and sanitization, preserving stereochemistry, isotopes and input tautomer choice. The config records carbon and size filters.
+
+Phase 1 holds out observed target edges and keeps other permitted observations for the same molecule. Hide all copies of each molecule–assay edge. Phase 2 holds out whole molecule identities and reports a stricter scaffold split separately. Restrict both feature fits to the declared training structures. Structures and labels use separate views. Phase 3 uses separate support/query access and remains a deferred scientific evaluation.
+
+The implementation benchmark reports record counts, label coverage, disjointness, structure-feature coverage and artifact identity. The matched scientific comparison planned for T005/T007 is exact Morgan and BRICS retrieval and GBA, same eligible corpus per phase, stable identity tie-breaking and explicit abstention. AP, coverage and hit counts belong to that evaluation. No new prediction scores are required to check that data, splits and features are wired together.
+
+The PCBA export does not carry raw SID, source readouts or their units. Preserve the available CID and CSV cell reference. The [NCBI PubChem data formats](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) and [assay outcome definitions](https://pubchem.ncbi.nlm.nih.gov/docs/bioassay-tag-names) describe the upstream records. The bounded PCBA export does not replace a native PubChem deposit snapshot with those fields.
