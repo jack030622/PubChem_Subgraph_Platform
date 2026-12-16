@@ -1,0 +1,36 @@
+{
+  "version": "1",
+  "snapshot_id": "pcba-t015-frozen-v1",
+  "source_kind": "pcba_benchmark",
+  "raw_sha256": "b429a13ff6310aabb2d5ae1f41ea9d9c025e2c73fbf733cea33a62b4f163db19",
+  "metadata_shards": {
+    "pubchem32.json": "6d8d99ac5d2baaf8c6623b3d9c47edd183038a4c70985b6c705c48c6d57d53a2",
+    "pubchem40.json": "0b6b141336a714d6dfa42677b0573775acc88c5905690ee3a45619516ceea986",
+    "pubchem48.json": "7da500f5e26e25d41f0be3ce32e47648116f4fb78cfc6e8cb287df4a1f56d683"
+  },
+  "source_aids": [
+    485297,
+    485313,
+    504444
+  ],
+  "target_aids": [
+    504332,
+    504339
+  ],
+  "max_rows": 10000,
+  "shard_rows": 1000,
+  "seed": 17,
+  "holdout_fraction": 0.2,
+  "standardization": {
+    "id": "rdkit-fragment-uncharger-4-80-v1",
+    "rdkit_version": "2023.09.6",
+    "min_heavy_atoms": 4,
+    "max_heavy_atoms": 80,
+    "require_carbon": true,
+    "salt": "fragment_parent",
+    "charge": "uncharge",
+    "stereo": "preserve",
+    "isotope": "preserve",
+    "tautomer": "preserve"
+  }
+}

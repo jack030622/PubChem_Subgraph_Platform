@@ -5,12 +5,12 @@ Task files are the source of truth for status and evidence. Keep this index sync
 | Task | Deliverable | Dependencies | Status |
 | --- | --- | --- | --- |
 | [T000](T000-repository-foundation.md) | Repository foundation | none | done |
-| [T001](T001-executable-contracts-and-configuration.md) | Executable contracts and configuration | T000 | todo |
-| [T002](T002-versioned-ingestion-and-standardization.md) | Versioned ingestion and standardization | T001 | todo |
-| [T003](T003-brics-and-morgan-fingerprints.md) | BRICS and Morgan fingerprints | T001, T002, T006 | todo |
+| [T001](T001-executable-contracts-and-configuration.md) | Executable contracts and configuration | T000 | done |
+| [T002](T002-versioned-ingestion-and-standardization.md) | Versioned ingestion and standardization | T001 | in_progress |
+| [T003](T003-brics-and-morgan-fingerprints.md) | BRICS and Morgan fingerprints | T001, T002, T006 | in_progress |
 | [T004](T004-ssm-and-hybrid-vocabulary-adapters.md) | SSM and hybrid vocabulary adapters | T003, T006 | todo |
 | [T005](T005-exact-retrieval-and-index.md) | Exact retrieval, index, and structural clustering | T003 | todo |
-| [T006](T006-split-and-leakage-enforcement.md) | Split and leakage enforcement | T001, T002 | todo |
+| [T006](T006-split-and-leakage-enforcement.md) | Split and leakage enforcement | T001, T002 | in_progress |
 | [T007](T007-gba-pilot-evaluation.md) | GBA pilot evaluation | T005, T006 | todo |
 | [T008](T008-gs-meta-prior-adapter-and-parity.md) | GS Meta prior adapter and parity | T003, T006 | todo |
 | [T009](T009-controlled-structural-prior-ablations.md) | Controlled structural prior ablations | T008, T007 | todo |
