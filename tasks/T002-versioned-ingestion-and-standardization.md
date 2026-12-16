@@ -20,4 +20,8 @@ Build a bounded reproducible PubChem assay pilot with raw provenance, molecule i
 
 ## Evidence
 
-Not started. Add validation commands, outcomes, artifact IDs, and limitations before marking done.
+- Bounded PCBA importer implemented and run on GPU3. Published dataset 5d6a9aa5c014d106703ad72bd277c771a003a1e1ec34dd33f624dd124d7c110c.
+- Input is the registered PCBA CSV export and three hashed PubChem summary shards. Retained 10,000 selected raw rows, 9,997 standardized structures and original mappings, 3 exclusions, 42,342 observed labels and 5 assay summaries.
+- One worker. 26.21 seconds wall time including raw hashing/scan; 151,816 KiB peak RSS and 44,933,414 bytes including manifests.
+- The interruption/resume fixture reproduces identical manifests, records and raw references. Changed config is rejected.
+- Native PubChem assay/table ingestion remains open. PCBA does not provide SID, qualifier, unit or original readout data. Keep T002 in progress until the native PubChem snapshot and source-mapping validation are available.
