@@ -6,7 +6,7 @@ Task files are the source of truth for status and evidence. Keep this index sync
 | --- | --- | --- | --- |
 | [T000](T000-repository-foundation.md) | Repository foundation | none | done |
 | [T001](T001-executable-contracts-and-configuration.md) | Executable contracts and configuration | T000 | done |
-| [T002](T002-versioned-ingestion-and-standardization.md) | Versioned ingestion and standardization | T001 | todo |
+| [T002](T002-versioned-ingestion-and-standardization.md) | Versioned ingestion and standardization | T001 | in_progress |
 | [T003](T003-brics-and-morgan-fingerprints.md) | BRICS and Morgan fingerprints | T001, T002, T006 | todo |
 | [T004](T004-ssm-and-hybrid-vocabulary-adapters.md) | SSM and hybrid vocabulary adapters | T003, T006 | todo |
 | [T005](T005-exact-retrieval-and-index.md) | Exact retrieval, index, and structural clustering | T003 | todo |

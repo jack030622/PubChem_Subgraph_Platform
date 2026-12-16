@@ -1,7 +1,8 @@
 # T002 Versioned ingestion and standardization
 
-Status: todo
-Owner: unassigned
+Status: in_progress
+Owner: GPU3
+Branch: agent/gpu/T002-ingestion
 Dependencies: T001
 
 ## Goal and deliverables
