@@ -1,15 +1,20 @@
 """Deterministic split policies and training-only label views."""
 from collections import Counter, defaultdict
+import hashlib
 import math
 from pathlib import Path
 
 from ..chemistry.standardize import scaffold_key
-from ..contracts import PHASES, require, strict_json, uint, validate_record
+from ..contracts import ContractError, PHASES, parse_json, require, strict_json, uint, validate_record
 from ..ingestion.pcba import read_table
 from ..storage.artifacts import (
     atomic_bytes, atomic_json, contained, content_id, digest_file, jsonl, jsonl_bytes, publish_manifest,
     run_identity, safe_output, shard_record, validate_manifest,
 )
+
+
+def _edge_id(molecule_id, assay_id):
+    return "edge-" + content_id([molecule_id, assay_id])
 
 
 def binary_edges(observations):
@@ -26,7 +31,7 @@ def binary_edges(observations):
         outcomes = {row["original_outcome"] for row in binary}
         refs = sorted({row["observation_id"] for row in values})
         if len(outcomes) == 1:
-            key = "edge-" + content_id([mol, aid])
+            key = _edge_id(mol, aid)
             edges[key] = dict(edge_id=key, molecule_id=mol, assay_id=aid,
                               label=int(outcomes == {"active"}), observation_ids=refs)
         elif len(outcomes) > 1:
@@ -113,9 +118,37 @@ def audit_unlabeled_external(molecules, external_rows):
     return sorted(overlap)
 
 
-def load_training_view(root):
-    """Read only allowed edge labels. Deliberately exclude evaluation outcomes."""
-    return tuple(jsonl(contained(root, "training/labels.jsonl")))
+def load_training_view(root, schema):
+    """Verify and load the labels for exactly the published training edges."""
+    manifest = validate_manifest(strict_json(contained(root, "manifest.json")), root, schema,
+                                 expected={"kind": "split"}, verify_files=False)
+    shards = {shard["path"]: shard for shard in manifest["shards"]}
+    split_name, labels_name = "split.json", "training/labels.jsonl"
+    # Read only these two shards and parse the same bytes whose hashes we verify.
+    verified = {}
+    for name in (split_name, labels_name):
+        require(name in shards, f"Missing required split shard: {name}")
+        path = contained(root, name)
+        require(path.is_file(), f"Missing split file: {name}")
+        data = path.read_bytes()
+        require(hashlib.sha256(data).hexdigest() == shards[name]["sha256"], f"Shard hash mismatch: {name}")
+        verified[name] = data
+
+    try:
+        split = validate_record("split", parse_json(verified[split_name].decode("utf-8")))
+        rows = tuple(validate_record("binary_edge", parse_json(line))
+                     for line in verified[labels_name].decode("utf-8").splitlines())
+    except ValueError as exc:
+        raise ContractError(f"Invalid training view: {exc}") from exc
+
+    split_id = content_id({key: value for key, value in split.items() if key != "split_id"})
+    require(split["split_id"] == manifest["split_id"] == split_id, "Split identity mismatch")
+    require(len(rows) == shards[labels_name]["row_count"], f"Shard count mismatch: {labels_name}")
+    ids = {row["edge_id"] for row in rows}
+    require(len(ids) == len(rows) and ids == set(split["train"]), "Labels do not match split training edges")
+    require(all(row["edge_id"] == _edge_id(row["molecule_id"], row["assay_id"]) for row in rows),
+            "Training edge identity mismatch")
+    return rows
 
 
 def build_split(config, dataset, output, schema, phase, *, source_commit, environment_id,

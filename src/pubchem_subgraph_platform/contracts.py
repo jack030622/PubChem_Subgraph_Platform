@@ -14,7 +14,7 @@ def require(condition, message):
         raise ContractError(message)
 
 
-def strict_json(path):
+def parse_json(data):
     def unique(pairs):
         obj = {}
         for key, value in pairs:
@@ -25,9 +25,12 @@ def strict_json(path):
     def invalid(value):
         raise ContractError(f"Invalid JSON constant: {value}")
 
+    return json.loads(data, object_pairs_hook=unique, parse_constant=invalid)
+
+
+def strict_json(path):
     try:
-        return json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=unique,
-                          parse_constant=invalid)
+        return parse_json(Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError) as exc:
         raise ContractError(f"Cannot read {path}: {exc}") from exc
 
@@ -94,6 +97,8 @@ RULES = {
     "assay_observation": dict(observation_id=identifier, molecule_id=identifier, assay_id=identifier,
                              source_record_ref=string, sid=nullable(identifier), snapshot_id=identifier,
                              original_outcome=one_of(*OUTCOMES)),
+    "binary_edge": dict(edge_id=identifier, molecule_id=identifier, assay_id=identifier,
+                        label=lambda value: uint(value) and value <= 1, observation_ids=IDS),
     "assay_readout": dict(observation_id=identifier, readout_name=string, readout_type=string,
                          raw_value=lambda x: string(x) or number(x), relation=OPTIONAL_TEXT,
                          unit=OPTIONAL_TEXT, condition=OPTIONAL_TEXT),
