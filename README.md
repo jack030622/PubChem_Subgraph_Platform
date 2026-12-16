@@ -1,6 +1,6 @@
 # PubChem Subgraph Platform
 
-Research infrastructure for a reusable BRICS/SSM molecular vocabulary, structure-aware clustering, assay-conditioned retrieval, evidence-backed guilt-by-association prediction, and secondary GS-Meta structural-prior ablations.
+Research infrastructure for molecule-assay relation prediction, useful support-assay selection from contextual and activity evidence, and molecular structure/subgraph relations. Reusable BRICS/SSM vocabularies, clustering, retrieval/GBA, and secondary GS-Meta ablations are candidate supporting methods.
 
 ## Current state
 
@@ -8,7 +8,13 @@ Scaffold and specifications only. Ingestion, mining, search, prediction, and tra
 
 ## Start here
 
-1. Read [agent rules](AGENTS.md), the [two-agent workflow](docs/agent-workflow.md), [architecture](docs/architecture.md), and the [research-direction decision](docs/decisions/0002-reusable-vocabulary-and-retrieval.md).
+Current research notes (Korean, updated 2026-12-12):
+
+- [Research goals and hypotheses](docs/research/research-goals-and-hypotheses.md): unobserved molecule-assay combinations, context/activity-based support selection, and molecular structure/subgraph evidence.
+- [Reviewed literature and relevance](docs/research/literature-map.md): 13 core papers, publication status, method summaries, applicability, and source-use boundaries.
+- [Research-priority decision, ADR 0003](docs/decisions/0003-molecule-assay-prediction-and-support-selection.md): records the researcher's current priorities; endpoints, label budgets, and new-assay protocols remain open.
+
+1. Read [agent rules](AGENTS.md), the [two-agent workflow](docs/agent-workflow.md), [architecture](docs/architecture.md), [ADR 0002](docs/decisions/0002-reusable-vocabulary-and-retrieval.md), and the [current research-priority decision](docs/decisions/0003-molecule-assay-prediction-and-support-selection.md).
 2. Review [data contracts](docs/specifications/data_contracts.md), [pipeline specifications](docs/specifications/pipelines.md), and [evaluation protocol](docs/specifications/evaluation.md).
 3. Select a ready task from the [backlog](tasks/README.md).
 4. Preserve [baseline identities](manifests/baselines/pcba_handoff.json).
