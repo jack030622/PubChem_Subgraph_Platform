@@ -1,0 +1,86 @@
+{
+  "source_commit": "637761e42b141dfe8344008dcf192e5b15ab76a6",
+  "python": "3.11.18",
+  "files": 38,
+  "probes": 14,
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "rdkit": "2023.9.6",
+    "torch": "2.2.2+cu118"
+  },
+  "method": "AST-extracted original function bodies and bounded synthetic inputs; no pilot imports, no labels or training",
+  "results": [
+    {
+      "name": "association",
+      "observation": "Absolute association is invariant to label inversion; all-missing source scores zero.",
+      "category": "reuse"
+    },
+    {
+      "name": "unknown_selector",
+      "observation": "Unknown selector silently returns the fusion ranking.",
+      "category": "adapt"
+    },
+    {
+      "name": "response_mask",
+      "observation": "Four available source values selected; positivity and availability are separate.",
+      "category": "reuse"
+    },
+    {
+      "name": "sparse_query",
+      "observation": "A row with three observed sources aborts under the fixed four-source policy.",
+      "category": "adapt"
+    },
+    {
+      "name": "singleton_rank",
+      "observation": "One candidate produces a nonfinite rank because the denominator is n-1.",
+      "category": "adapt"
+    },
+    {
+      "name": "chemistry_policy",
+      "observation": "T014 accepts ethanol; T015 excludes it. Both agree on a five-heavy-atom salt. Uncut butane has no BRICS terms.",
+      "category": "adapt"
+    },
+    {
+      "name": "single_class_lr",
+      "observation": "T015 response LR rejects a one-class training set.",
+      "category": "adapt"
+    },
+    {
+      "name": "single_class_t014",
+      "observation": "T014 has an explicit constant fallback, unlike the T015 LR helper.",
+      "category": "reuse"
+    },
+    {
+      "name": "unobserved_source_embedding",
+      "observation": "An entirely unobserved source column creates nonfinite descriptor coordinates.",
+      "category": "adapt"
+    },
+    {
+      "name": "zero_similarity",
+      "observation": "Zero similarity returns training prevalence (0.5), with max similarity zero; no abstention status.",
+      "category": "adapt"
+    },
+    {
+      "name": "small_neighbor_pool",
+      "observation": "Fewer than 128 anchors fails at fixed topk(128). CPU allocation shim only; ranking body unchanged.",
+      "category": "adapt"
+    },
+    {
+      "name": "metrics",
+      "observation": "Perfect ranking AP is one; single-class query AP is undefined.",
+      "category": "reuse"
+    },
+    {
+      "name": "cache_identity",
+      "observation": "Changing Morgan cache bytes leaves the prediction fingerprint unchanged.",
+      "category": "adapt"
+    },
+    {
+      "name": "archive_selection",
+      "observation": "The actual ZIP selection loop includes directed_reference.py while excluding the matrix.",
+      "category": "adapt"
+    }
+  ]
+}
