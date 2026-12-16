@@ -16,7 +16,7 @@ Task files are the source of truth for status and evidence. Keep this index sync
 | [T009](T009-controlled-structural-prior-ablations.md) | Controlled structural prior ablations | T008, T007 | todo |
 | [T011](T011-assay-conditioned-retrieval-and-cluster-evaluation.md) | Assay-conditioned search and cluster evaluation | T004, T005, T007 | todo |
 | [T010](T010-measured-scale-expansion.md) | Measured scale expansion | T005, T007, T011 | todo |
-| [T012](T012-assay-selection-task-framing.md) | Assay-selection task and pilot decision brief | T000 | todo |
+| [T012](T012-assay-selection-task-framing.md) | Assay-selection task and pilot decision brief | T000 | done |
 | [T013](T013-research-summary-and-hypotheses.md) | Reviewed literature and current research goals/hypotheses | T000 | done |
 | [T014](T014-pilot.md) | ChEMBL transfer side experiment | T000 | done |
 | [T015](T015-edge.md) | Masked edge study | T014 | done |
