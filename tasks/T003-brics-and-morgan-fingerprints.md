@@ -19,4 +19,7 @@ Implement a shared, label-free BRICS structural vocabulary and a Morgan comparat
 
 ## Evidence
 
-Not started. Add validation commands, outcomes, artifact IDs, and limitations before marking done.
+- Bounded pipeline implementation trained BRICS vocabularies on 9,997, 7,998 and 8,061 allowed structures for edge, molecule and scaffold splits. Vocabulary sizes are 1,795, 1,524 and 1,530.
+- Immutable transform preserves attachment labels, sorted component IDs, explicit empty/OOV behavior and fixed Morgan parameters. Sparse Parquet rows are hash- and count-verified.
+- Tests cover canonical reparse, OOV, empty decomposition, policy identity and deterministic ordering. A scaffold rerun with no observation or truth files reproduced the exact feature artifacts.
+- [Bounded execution evidence](../reports/platform-core/README.md). Full acceptance remains tied to T002 native source provenance and T006 checks on that snapshot.

@@ -1,0 +1,19 @@
+name: Platform pilot contracts
+
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  contracts-and-fixtures:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --require-hashes -r requirements-platform.lock
+      - run: python -B -m unittest discover -s tests/contracts -v
+      - run: python -B -m unittest discover -s tests/integration -v
+      - run: python -B -m pubchem_subgraph_platform.cli validate-config configs/datasets/pcba-bounded-v1.json

@@ -4,7 +4,7 @@ Research infrastructure for molecule-assay relation prediction, useful support-a
 
 ## Current state
 
-Scaffold and specifications only. Ingestion, mining, search, prediction, and training are not implemented. No PubChem download or new training has been launched. The existing PCBA repository remains a read-only baseline.
+A bounded CPU pipeline now validates artifact contracts, ingests the pinned PCBA snapshot, creates restricted split views and publishes sparse Morgan/BRICS features. See [execution results and commands](reports/platform-core/README.md). Native PubChem ingestion, exact retrieval and GBA remain separate implementation work.
 
 ## Start here
 
@@ -33,7 +33,7 @@ psp --version
 .venv/bin/python scripts/validate_scaffold.py
 ```
 
-Only CLI help/version is implemented. The scaffold runtime is standard-library only; packaging uses setuptools. Runtime dependencies and a lock file are selected during implementation. `.env.example` documents future runner paths; the scaffold does not load `.env` automatically.
+The CLI exposes config, record and artifact validation, bounded ingestion, splits and feature generation. The tested Python 3.11 scientific environment is pinned in `requirements-platform.lock`. The CLI takes explicit runtime paths.
 
 ## Layout
 

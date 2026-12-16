@@ -1,6 +1,6 @@
 # Pipeline specifications
 
-The command names below are planned interfaces. The scaffold implements only help and version.
+The bounded PCBA path implements `psp ingest`, `psp split` and `psp features`. Other command names below describe planned interfaces. See [the bounded protocol](T001-bounded-benchmark.md) and [run evidence](../../reports/platform-core/README.md).
 
 ## Ingestion and standardization
 
