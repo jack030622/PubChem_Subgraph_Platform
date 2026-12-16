@@ -128,14 +128,14 @@ def train(a,method,k,graphs,limit):
     print("GPU_OK",a,method,k,round(time.monotonic()-start,1),flush=True)
 
 
-def main(worker):
+def main(worker, workers):
     torch.set_num_threads(1)
     torch.backends.cuda.matmul.allow_tf32=True
     limit = int((R/"start").read_text())+39600
     print("GPU",torch.cuda.get_device_name(0),flush=True)
     graphs = load_graphs()
     (R/"gpu").mkdir(exist_ok=True)
-    ours = TEST[worker::2]
+    ours = TEST[worker::workers]
     for a in ours:
         train(a,"phi",0,graphs,limit)
         train(a,"phi_training_aux",4,graphs,limit)
@@ -158,4 +158,4 @@ def main(worker):
 
 
 if __name__=="__main__":
-    main(int(sys.argv[1]))
+    main(int(sys.argv[1]),int(sys.argv[2]) if len(sys.argv)>2 else 2)
