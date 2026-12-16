@@ -1,5 +1,7 @@
 # Assay-selection meeting brief
 
+Historical proposal. For the researcher's 2026-12-12 priorities, use [current goals and hypotheses](research-goals-and-hypotheses.md) and [ADR 0003](../decisions/0003-molecule-assay-prediction-and-support-selection.md). For updated publication status and the AssayMatch preprint/journal result difference, use the [literature map](literature-map.md). Numerical claims below refer to the linked historical versions, not automatically to the journal editions.
+
 Status: proposal for discussion, not an adopted protocol. This brief lets agents in both environments work from the same literature context without requiring access to Notion or the presentation. The accepted scope remains [ADR 0002](../decisions/0002-reusable-vocabulary-and-retrieval.md).
 
 ## Task → prior approach → limit → our question

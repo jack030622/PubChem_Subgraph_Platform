@@ -1,5 +1,7 @@
 # Source provenance
 
+Current synthesis (2026-12-12): [reviewed literature](research/literature-map.md), [research goals and hypotheses](research/research-goals-and-hypotheses.md), and [ADR 0003](decisions/0003-molecule-assay-prediction-and-support-selection.md). The literature map includes source-use boundaries and version corrections, including AssayMatch's 2026 journal publication. Older notes below retain their historical context.
+
 - [PCBA handoff tag](https://github.com/jack030622/pcba_project/tree/pcba-research-handoff-20261005): commit `6492777c42d93d8b9978bb5d93d14d197a614332`.
 - [Project handoff](https://github.com/jack030622/pcba_project/blob/pcba-research-handoff-20261005/docs/PROJECT_HANDOFF.md).
 - [GS Meta baseline](https://github.com/jack030622/pcba_project/blob/pcba-research-handoff-20261005/docs/GS_META_BASELINE.md).
