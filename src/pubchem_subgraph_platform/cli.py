@@ -31,6 +31,13 @@ def main(argv=None):
     ingest.add_argument("--summaries", type=Path, required=True)
     _output_args(ingest)
 
+    split = commands.add_parser("split", help="Build a held-out split and restricted label view")
+    split.add_argument("--config", type=Path, required=True)
+    split.add_argument("--dataset", type=Path, required=True)
+    split.add_argument("--phase", required=True)
+    split.add_argument("--support-count", type=int)
+    _output_args(split)
+
     args = parser.parse_args(argv)
     try:
         if args.command == "validate-config":
@@ -47,6 +54,14 @@ def main(argv=None):
                                  args.output, args.schema, source_commit=args.source_commit,
                                  environment_id=args.environment_id, baseline_roots=args.protect)
             print(result["artifact_id"])
+        elif args.command == "split":
+            from .evaluation.splits import build_split
+
+            result = build_split(load_pilot(args.config), args.dataset, args.output, args.schema,
+                                 args.phase, source_commit=args.source_commit,
+                                 environment_id=args.environment_id, baseline_roots=args.protect,
+                                 support_count=args.support_count)
+            print(result["split_id"])
         else:
             parser.print_help()
     except (ContractError, OSError, ValueError) as exc:

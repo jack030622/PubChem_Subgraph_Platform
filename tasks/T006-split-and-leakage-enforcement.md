@@ -1,7 +1,8 @@
 # T006 Split and leakage enforcement
 
-Status: todo
-Owner: unassigned
+Status: in_progress
+Owner: GPU3
+Branch: agent/gpu/T006-splits
 Dependencies: T001, T002
 
 ## Goal and deliverables
