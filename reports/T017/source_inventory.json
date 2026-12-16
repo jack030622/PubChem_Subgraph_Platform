@@ -1,0 +1,787 @@
+{
+  "source_commit": "637761e42b141dfe8344008dcf192e5b15ab76a6",
+  "files": [
+    {
+      "path": "experiments/audit.py",
+      "sha256": "23cbef63e2449c9d0888c1c3a508cccd35742cc84c345ede820dc243979d20fc",
+      "lines": 48,
+      "functions": [
+        {
+          "name": "sha",
+          "line": 6,
+          "end": 6
+        },
+        {
+          "name": "check",
+          "line": 28,
+          "end": 31
+        }
+      ]
+    },
+    {
+      "path": "experiments/bundle.py",
+      "sha256": "73b5799cacdf54c33ce7944b009694cbfdf0b33c407ed6d3ef8b6e360dea7ba7",
+      "lines": 25,
+      "functions": [
+        {
+          "name": "digest",
+          "line": 5,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "path": "experiments/design.py",
+      "sha256": "59ee17c69f64141e6531279adf496a33375da187e90692713b4731be24f333fe",
+      "lines": 114,
+      "functions": [
+        {
+          "name": "put",
+          "line": 12,
+          "end": 13
+        },
+        {
+          "name": "save_text",
+          "line": 23,
+          "end": 24
+        },
+        {
+          "name": "ids",
+          "line": 25,
+          "end": 25
+        },
+        {
+          "name": "matrix",
+          "line": 26,
+          "end": 28
+        },
+        {
+          "name": "labels",
+          "line": 29,
+          "end": 29
+        },
+        {
+          "name": "predict",
+          "line": 30,
+          "end": 46
+        },
+        {
+          "name": "scores",
+          "line": 47,
+          "end": 63
+        },
+        {
+          "name": "select",
+          "line": 64,
+          "end": 77
+        },
+        {
+          "name": "tune",
+          "line": 78,
+          "end": 96
+        },
+        {
+          "name": "plan",
+          "line": 97,
+          "end": 111
+        },
+        {
+          "name": "summary",
+          "line": 50,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_archive.py",
+      "sha256": "9e54362876a3a5a236d1e7a94b6b275af8ff3a29933ccbc53b6bc68a702f6398",
+      "lines": 23,
+      "functions": []
+    },
+    {
+      "path": "experiments/edge_audit.py",
+      "sha256": "10ed5e10dc7f76a264bde2129ba7f01e41f0334a4418754ebe44f55a4bde56e4",
+      "lines": 42,
+      "functions": []
+    },
+    {
+      "path": "experiments/edge_aux.py",
+      "sha256": "1d84a6106052f16aa86200d6e315876e22fef08f0cc1d98c282d5524b7c19ecb",
+      "lines": 68,
+      "functions": [
+        {
+          "name": "MultiTask",
+          "line": 3,
+          "end": 9
+        },
+        {
+          "name": "trainonly",
+          "line": 10,
+          "end": 54
+        },
+        {
+          "name": "__init__",
+          "line": 4,
+          "end": 5
+        },
+        {
+          "name": "forward",
+          "line": 6,
+          "end": 9
+        },
+        {
+          "name": "tensor",
+          "line": 28,
+          "end": 28
+        },
+        {
+          "name": "pack",
+          "line": 33,
+          "end": 34
+        },
+        {
+          "name": "infer",
+          "line": 35,
+          "end": 37
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_aux_freeze.py",
+      "sha256": "3352df19822de19a4db6eb29b4bba9fb39cb4f58a8b032e7ca80a35106d3c135",
+      "lines": 22,
+      "functions": []
+    },
+    {
+      "path": "experiments/edge_common.py",
+      "sha256": "db2e672a23b1b3ef524dc3ba21a571842ae5e7e4e043486784d90cdbb3dbdc0b",
+      "lines": 63,
+      "functions": [
+        {
+          "name": "sha",
+          "line": 5,
+          "end": 9
+        },
+        {
+          "name": "store",
+          "line": 10,
+          "end": 13
+        },
+        {
+          "name": "fold",
+          "line": 19,
+          "end": 25
+        },
+        {
+          "name": "rank",
+          "line": 26,
+          "end": 26
+        },
+        {
+          "name": "association",
+          "line": 27,
+          "end": 32
+        },
+        {
+          "name": "ranking",
+          "line": 33,
+          "end": 43
+        },
+        {
+          "name": "features",
+          "line": 44,
+          "end": 58
+        },
+        {
+          "name": "path",
+          "line": 59,
+          "end": 60
+        },
+        {
+          "name": "fingerprint",
+          "line": 61,
+          "end": 62
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_context.py",
+      "sha256": "0e542ceba097e67fa5c20f6872e25f966f856a3bbbf80dafec5b33a2dc794524",
+      "lines": 57,
+      "functions": [
+        {
+          "name": "encode",
+          "line": 3,
+          "end": 20
+        },
+        {
+          "name": "run",
+          "line": 21,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_controls.py",
+      "sha256": "6a2b2ff0872eb19fce6f9a5ae543400104c0735ec0153e2af5678081b105c02e",
+      "lines": 74,
+      "functions": [
+        {
+          "name": "lr",
+          "line": 6,
+          "end": 8
+        },
+        {
+          "name": "neighbours",
+          "line": 9,
+          "end": 30
+        },
+        {
+          "name": "run",
+          "line": 31,
+          "end": 70
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_curve.py",
+      "sha256": "4ee2db00a2b23e8b9eb46ff10740f61dab4f36ea46e60a5c8aa315f2c14c02c9",
+      "lines": 36,
+      "functions": [
+        {
+          "name": "run",
+          "line": 3,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_data.py",
+      "sha256": "e522ce110f3cce899febd98f3a713ebfdff327b9dac4ed03fdba4a9cab5bde20",
+      "lines": 25,
+      "functions": []
+    },
+    {
+      "path": "experiments/edge_embedding.py",
+      "sha256": "aa4c9e05786321433e85c7873ed230865804755631c07fc08f1751587a63cbbb",
+      "lines": 60,
+      "functions": [
+        {
+          "name": "unit",
+          "line": 4,
+          "end": 5
+        },
+        {
+          "name": "orders",
+          "line": 6,
+          "end": 33
+        },
+        {
+          "name": "run",
+          "line": 34,
+          "end": 56
+        },
+        {
+          "name": "greedy",
+          "line": 17,
+          "end": 29
+        },
+        {
+          "name": "order",
+          "line": 30,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_extra_freeze.py",
+      "sha256": "4ddac715c392706f93a3986651196494bab2c8a77021622f88c8f96f899628c2",
+      "lines": 51,
+      "functions": [
+        {
+          "name": "load",
+          "line": 4,
+          "end": 25
+        },
+        {
+          "name": "bundle",
+          "line": 26,
+          "end": 31
+        },
+        {
+          "name": "main",
+          "line": 32,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_extra_score.py",
+      "sha256": "6bc7dfbad165ee1fa1c969bca7cc6213cdcfd578a210b4dec581a3338c6b04c2",
+      "lines": 62,
+      "functions": [
+        {
+          "name": "verify",
+          "line": 4,
+          "end": 8
+        },
+        {
+          "name": "score",
+          "line": 9,
+          "end": 61
+        },
+        {
+          "name": "add",
+          "line": 16,
+          "end": 19
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_freeze.py",
+      "sha256": "2f1340590301f11815e1727af0dc0a1841e62e8a1fe86e40fc9c6016675dd1e0",
+      "lines": 98,
+      "functions": [
+        {
+          "name": "files",
+          "line": 9,
+          "end": 10
+        },
+        {
+          "name": "arrays",
+          "line": 11,
+          "end": 21
+        },
+        {
+          "name": "norm",
+          "line": 22,
+          "end": 23
+        },
+        {
+          "name": "choose",
+          "line": 24,
+          "end": 26
+        },
+        {
+          "name": "tune",
+          "line": 28,
+          "end": 51
+        },
+        {
+          "name": "rawmodels",
+          "line": 52,
+          "end": 59
+        },
+        {
+          "name": "groups",
+          "line": 60,
+          "end": 62
+        },
+        {
+          "name": "ensemble",
+          "line": 63,
+          "end": 72
+        },
+        {
+          "name": "main",
+          "line": 73,
+          "end": 97
+        },
+        {
+          "name": "read",
+          "line": 13,
+          "end": 16
+        },
+        {
+          "name": "stack",
+          "line": 32,
+          "end": 33
+        },
+        {
+          "name": "mat",
+          "line": 42,
+          "end": 42
+        },
+        {
+          "name": "pool",
+          "line": 44,
+          "end": 44
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_graph.py",
+      "sha256": "0b828fc40813a1d72be64c22ad9b35812e1f9d388275ee532641ff166f4b53c6",
+      "lines": 38,
+      "functions": [
+        {
+          "name": "encode",
+          "line": 6,
+          "end": 22
+        },
+        {
+          "name": "process",
+          "line": 24,
+          "end": 25
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_joint.py",
+      "sha256": "6535263eed1aac9fb492ad3e8a1eab3f53930f3d6273daa515fe5fd6e24d688f",
+      "lines": 76,
+      "functions": [
+        {
+          "name": "Conditioned",
+          "line": 4,
+          "end": 22
+        },
+        {
+          "name": "fit",
+          "line": 23,
+          "end": 57
+        },
+        {
+          "name": "__init__",
+          "line": 5,
+          "end": 15
+        },
+        {
+          "name": "forward",
+          "line": 16,
+          "end": 22
+        },
+        {
+          "name": "pack",
+          "line": 37,
+          "end": 38
+        },
+        {
+          "name": "infer",
+          "line": 39,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_mpnn.py",
+      "sha256": "12afff897cb9b53563c78d2b0e62670895a3d45d447ca01bdd7c59db03441dd6",
+      "lines": 68,
+      "functions": [
+        {
+          "name": "load_graphs",
+          "line": 7,
+          "end": 17
+        },
+        {
+          "name": "Net",
+          "line": 18,
+          "end": 24
+        },
+        {
+          "name": "run",
+          "line": 25,
+          "end": 58
+        },
+        {
+          "name": "__init__",
+          "line": 19,
+          "end": 23
+        },
+        {
+          "name": "forward",
+          "line": 24,
+          "end": 24
+        },
+        {
+          "name": "pack",
+          "line": 37,
+          "end": 38
+        },
+        {
+          "name": "predict",
+          "line": 39,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_panel.py",
+      "sha256": "6e3a40e9299073c4aafc3fe966561a64c623875469ac9cb47a6deeddada1020b",
+      "lines": 56,
+      "functions": [
+        {
+          "name": "make",
+          "line": 15,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_policy.py",
+      "sha256": "8bd1acf8186ab2bc803d3a1fb6ba483716472baeeb5a19e864cac6721e235cb8",
+      "lines": 81,
+      "functions": [
+        {
+          "name": "descriptor",
+          "line": 6,
+          "end": 16
+        },
+        {
+          "name": "fit_orders",
+          "line": 17,
+          "end": 38
+        },
+        {
+          "name": "conditional",
+          "line": 39,
+          "end": 53
+        },
+        {
+          "name": "run",
+          "line": 54,
+          "end": 77
+        },
+        {
+          "name": "utility",
+          "line": 29,
+          "end": 31
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_replay.sh",
+      "sha256": "3e47fe6b942118b4fce3f724eebc01b4a71983362e144d7be692cda395d53d09",
+      "lines": 54,
+      "functions": []
+    },
+    {
+      "path": "experiments/edge_score.py",
+      "sha256": "8d5e7bb399c99e0d262f622619a7dfe8c0e59c8ac5fa7812c4513f7bd31d80d6",
+      "lines": 81,
+      "functions": [
+        {
+          "name": "metrics",
+          "line": 6,
+          "end": 10
+        },
+        {
+          "name": "main",
+          "line": 11,
+          "end": 80
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_select.py",
+      "sha256": "0aaede342bd9c5611406763a98422ac9c54a288b18b460f0eea338ca0570da33",
+      "lines": 26,
+      "functions": [
+        {
+          "name": "profile",
+          "line": 5,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_ssm.py",
+      "sha256": "9d43bbf3f0512564f9870b23b41bab73de64cf7a0165171ae01c917fbe5f6255",
+      "lines": 83,
+      "functions": [
+        {
+          "name": "patterns",
+          "line": 17,
+          "end": 37
+        },
+        {
+          "name": "directed",
+          "line": 38,
+          "end": 46
+        },
+        {
+          "name": "run",
+          "line": 47,
+          "end": 78
+        },
+        {
+          "name": "score",
+          "line": 20,
+          "end": 22
+        },
+        {
+          "name": "both",
+          "line": 25,
+          "end": 26
+        }
+      ]
+    },
+    {
+      "path": "experiments/edge_summary.py",
+      "sha256": "b691600db33c7f01f29d8601741c575592dee1a857ecce77b5be6b1b9e323275",
+      "lines": 54,
+      "functions": []
+    },
+    {
+      "path": "experiments/edge_view.py",
+      "sha256": "cd3503b62ba76df26e468a71951ae22961f2b9389f26b64fb8638a7864c1330c",
+      "lines": 69,
+      "functions": []
+    },
+    {
+      "path": "experiments/evaluate.py",
+      "sha256": "22b7c74c35a32d14eff85f5473a63ac692297edcf819e2302e4a992f08679054",
+      "lines": 49,
+      "functions": [
+        {
+          "name": "agg",
+          "line": 31,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "path": "experiments/fetch.py",
+      "sha256": "db502916ba4e7b4bbf70947039afd21ba67a7234e4cb8ba1ce431b6be3a9005e",
+      "lines": 23,
+      "functions": [
+        {
+          "name": "get",
+          "line": 5,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "path": "experiments/influence.py",
+      "sha256": "90f070cd7ada87cb73ab0f4812a93bca26330b9f06037fba00deb6ff1e8972a2",
+      "lines": 56,
+      "functions": [
+        {
+          "name": "call",
+          "line": 10,
+          "end": 12
+        },
+        {
+          "name": "compatible_call",
+          "line": 20,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "path": "experiments/manifest.py",
+      "sha256": "f78cdabde84ad28d0856d1e384f460e80ed1ddcaf3d48c55049ec079275da1b5",
+      "lines": 28,
+      "functions": [
+        {
+          "name": "sha",
+          "line": 5,
+          "end": 5
+        },
+        {
+          "name": "count",
+          "line": 6,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "path": "experiments/models.py",
+      "sha256": "a0e1bd93e0ec1ff9a5bb95ca8b04ad7d2fa3d9db3084cee52fde0d5961686582",
+      "lines": 54,
+      "functions": [
+        {
+          "name": "point",
+          "line": 11,
+          "end": 11
+        },
+        {
+          "name": "loader",
+          "line": 12,
+          "end": 16
+        },
+        {
+          "name": "chem",
+          "line": 17,
+          "end": 34
+        }
+      ]
+    },
+    {
+      "path": "experiments/prepare.py",
+      "sha256": "3b207bb9b51f757cce18c06e7b156d2e01a9e656d4bc11668f20757cc598b1de",
+      "lines": 49,
+      "functions": [
+        {
+          "name": "write",
+          "line": 10,
+          "end": 11
+        },
+        {
+          "name": "clean",
+          "line": 13,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "path": "experiments/run_T014.sh",
+      "sha256": "5000ade91c1a6ec97466970bccd4f5c3cb41c217b2746b352917b916e29ee54a",
+      "lines": 39,
+      "functions": []
+    },
+    {
+      "path": "experiments/split.py",
+      "sha256": "dfa3c477c2d000754523bb0e48b823d236ae0cf49d84ba16cc8785c3d317faf0",
+      "lines": 60,
+      "functions": [
+        {
+          "name": "find",
+          "line": 14,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "path": "experiments/summary.py",
+      "sha256": "3edce7760b100790f84218455da04d8a0a93d29195169cc9ed3ce8a557d1d719",
+      "lines": 42,
+      "functions": [
+        {
+          "name": "fmt",
+          "line": 5,
+          "end": 8
+        },
+        {
+          "name": "table",
+          "line": 9,
+          "end": 12
+        },
+        {
+          "name": "protein_report",
+          "line": 13,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "path": "experiments/test_T014.js",
+      "sha256": "4c3bebac34e593c59602dfd6a424065e0d754fc84810ad4240b5a7b9653aa6e5",
+      "lines": 18,
+      "functions": []
+    },
+    {
+      "path": "experiments/viewer.py",
+      "sha256": "5c69b49428e5a57d77e52ca1951b0a4c19382e58994a3777d2a128f5a8efb315",
+      "lines": 52,
+      "functions": [
+        {
+          "name": "records",
+          "line": 5,
+          "end": 6
+        }
+      ]
+    }
+  ]
+}
