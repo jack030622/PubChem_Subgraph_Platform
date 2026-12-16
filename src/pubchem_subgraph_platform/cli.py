@@ -38,6 +38,11 @@ def main(argv=None):
     split.add_argument("--support-count", type=int)
     _output_args(split)
 
+    features = commands.add_parser("features", help="Fit frozen BRICS and encode Morgan/BRICS")
+    features.add_argument("--dataset", type=Path, required=True)
+    features.add_argument("--split", type=Path, required=True)
+    features.add_argument("--min-df", type=int, default=2)
+    _output_args(features)
     args = parser.parse_args(argv)
     try:
         if args.command == "validate-config":
@@ -62,6 +67,13 @@ def main(argv=None):
                                  environment_id=args.environment_id, baseline_roots=args.protect,
                                  support_count=args.support_count)
             print(result["split_id"])
+        elif args.command == "features":
+            from .fingerprints.build import build_features
+
+            result = build_features(args.dataset, args.split, args.output, args.schema, min_df=args.min_df,
+                                    source_commit=args.source_commit, environment_id=args.environment_id,
+                                    baseline_roots=args.protect)
+            print(result["vocabulary_id"])
         else:
             parser.print_help()
     except (ContractError, OSError, ValueError) as exc:

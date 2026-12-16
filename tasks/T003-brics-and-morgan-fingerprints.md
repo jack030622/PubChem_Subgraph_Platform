@@ -1,7 +1,8 @@
 # T003 BRICS and Morgan fingerprints
 
-Status: todo
-Owner: unassigned
+Status: in_progress
+Owner: GPU3
+Branch: agent/gpu/T003-shared-features
 Dependencies: T001, T002, T006
 
 ## Goal and deliverables
