@@ -23,7 +23,7 @@ Task files are the source of truth for status and evidence. Keep this index sync
 | [T016](T016-assay-budget.md) | Activity embeddings and per-assay budgets | T015 | done |
 | [T017](T017-experiment-code-reuse-review.md) | T014/T015 code reuse review | T012, T013 | done |
 | [T018](T018-text-aux-replication.md) | Independent text and auxiliary supervision replication | T016 | done |
-| [T019](T019-assay-set-selection.md) | Few-shot assay subset selection | T012, T013, T015, T018 | in_progress |
+| [T019](T019-assay-set-selection.md) | Few-shot assay subset selection | T012, T013, T015, T018 | done |
 
 The first baseline milestone is T001-T003 plus T005-T007: phase-1 masked known-molecule/known-assay edges, then phase-2 unseen molecules on known assays, with Morgan and BRICS retrieval/GBA. T004 supplies assay-specific SSM/BRICS mappings; T011 tests the central cross-assay retrieval and clustering hypothesis. Phase-3 new-assay transfer is deferred until support-label budgets are specified. T008-T009 remain secondary GS-Meta transfer tests. T010 is measured expansion, not permission to launch an unbounded download or training job.
 
