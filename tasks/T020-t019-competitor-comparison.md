@@ -1,7 +1,8 @@
 # T020 Matched competitor comparison on the T019 PCBA split
 
-Status: todo
-Owner: GPU-server agent when claimed
+Status: in_progress
+Owner: Codex (GPU3)
+Branch: agent/gpu/T020-t019-competitor-comparison
 Dependencies: T021
 
 Required experiment input: the sealed `T019-20261217` GPU run described in the
