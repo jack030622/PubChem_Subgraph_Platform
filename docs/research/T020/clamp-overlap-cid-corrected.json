@@ -1,0 +1,873 @@
+{
+  "assay_cut_first_60pct": 12601,
+  "catalogue_sha256": {
+    "assay_names.parquet": "25f1a7c8b8a7a9d4f889b6fe8a0b200980afc1655133bdcf0a2c3df631b83f6d",
+    "compound_names.parquet": "dc74d0763f3a9cc4a2b18dd5d8d4a3fa5a8e840ef4c2494bbc082ca8acad5964",
+    "compound_smiles.parquet": "3dcb71a26418f3d51fa3031cbdecff0a8d2b67b7ba8486d55c24a69133649985"
+  },
+  "comparisons": [
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1932,
+      "T019_scaffold_groups": 907,
+      "T019_scaffold_groups_with_catalogue_CID": 907,
+      "aid": "899",
+      "aid_catalogue_index": 622,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 883,
+      "cohort": "fresh",
+      "exact_catalogue_SMILES_by_CID": 7,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "883",
+        "884",
+        "885",
+        "891",
+        "899"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1906,
+      "T019_scaffold_groups": 990,
+      "T019_scaffold_groups_with_catalogue_CID": 990,
+      "aid": "914",
+      "aid_catalogue_index": 636,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 914,
+      "cohort": "fresh",
+      "exact_catalogue_SMILES_by_CID": 8,
+      "query_CIDs_in_catalogue": 1953,
+      "query_rows": 1953,
+      "same_campaign_catalogue_aids": [
+        "914",
+        "915"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1539,
+      "T019_scaffold_groups_with_catalogue_CID": 1539,
+      "aid": "2101",
+      "aid_catalogue_index": 1538,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2101,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 7,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2101"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1594,
+      "T019_scaffold_groups_with_catalogue_CID": 1594,
+      "aid": "492947",
+      "aid_catalogue_index": 10344,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 492947,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 2,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "492947"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1400,
+      "T019_scaffold_groups_with_catalogue_CID": 1400,
+      "aid": "995",
+      "aid_catalogue_index": 716,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 995,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 5,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1454",
+        "995"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1524,
+      "T019_scaffold_groups_with_catalogue_CID": 1524,
+      "aid": "1469",
+      "aid_catalogue_index": 1100,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1469,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 5,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1469",
+        "1479"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1415,
+      "T019_scaffold_groups_with_catalogue_CID": 1415,
+      "aid": "1030",
+      "aid_catalogue_index": 748,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1030,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 7,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1030"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1533,
+      "T019_scaffold_groups_with_catalogue_CID": 1533,
+      "aid": "2662",
+      "aid_catalogue_index": 1916,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2662,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2662"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1546,
+      "T019_scaffold_groups_with_catalogue_CID": 1546,
+      "aid": "2675",
+      "aid_catalogue_index": 1928,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2675,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 2,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2675"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1171,
+      "T019_scaffold_groups_with_catalogue_CID": 1171,
+      "aid": "903",
+      "aid_catalogue_index": 626,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 902,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "504706",
+        "902",
+        "903",
+        "904",
+        "924"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1582,
+      "T019_scaffold_groups_with_catalogue_CID": 1582,
+      "aid": "720707",
+      "aid_catalogue_index": 15921,
+      "aid_in_first_60pct_of_pubchem18": false,
+      "campaign": 720707,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "720707",
+        "720708",
+        "720709",
+        "720711"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1585,
+      "T019_scaffold_groups_with_catalogue_CID": 1585,
+      "aid": "463254",
+      "aid_catalogue_index": 9688,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 927,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "463254",
+        "927"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1537,
+      "T019_scaffold_groups_with_catalogue_CID": 1537,
+      "aid": "1631",
+      "aid_catalogue_index": 1215,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1631,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 3,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1631",
+        "1634"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1555,
+      "T019_scaffold_groups_with_catalogue_CID": 1555,
+      "aid": "624288",
+      "aid_catalogue_index": 13259,
+      "aid_in_first_60pct_of_pubchem18": false,
+      "campaign": 624287,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 2,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "624287",
+        "624288"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1475,
+      "T019_scaffold_groups_with_catalogue_CID": 1475,
+      "aid": "1458",
+      "aid_catalogue_index": 1090,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1458,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 4,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1458"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1447,
+      "T019_scaffold_groups_with_catalogue_CID": 1447,
+      "aid": "881",
+      "aid_catalogue_index": 605,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 881,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 8,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1452",
+        "881",
+        "887"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1996,
+      "T019_scaffold_groups": 1419,
+      "T019_scaffold_groups_with_catalogue_CID": 1419,
+      "aid": "938",
+      "aid_catalogue_index": 660,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 926,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 7,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "926",
+        "938"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1484,
+      "T019_scaffold_groups_with_catalogue_CID": 1484,
+      "aid": "2549",
+      "aid_catalogue_index": 1847,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2528,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 4,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2528",
+        "2549"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1474,
+      "T019_scaffold_groups_with_catalogue_CID": 1474,
+      "aid": "2147",
+      "aid_catalogue_index": 1566,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2147,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 0,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2147"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1472,
+      "T019_scaffold_groups_with_catalogue_CID": 1472,
+      "aid": "1457",
+      "aid_catalogue_index": 1089,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1457,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 4,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1457"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1403,
+      "T019_scaffold_groups_with_catalogue_CID": 1403,
+      "aid": "925",
+      "aid_catalogue_index": 647,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 925,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 8,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "925"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1581,
+      "T019_scaffold_groups_with_catalogue_CID": 1581,
+      "aid": "624291",
+      "aid_catalogue_index": 13262,
+      "aid_in_first_60pct_of_pubchem18": false,
+      "campaign": 624291,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "624291"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 943,
+      "T019_scaffold_groups_with_catalogue_CID": 943,
+      "aid": "493208",
+      "aid_catalogue_index": 10547,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 493208,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 0,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "493208"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1558,
+      "T019_scaffold_groups_with_catalogue_CID": 1558,
+      "aid": "504467",
+      "aid_catalogue_index": 10839,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 504466,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 2,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "504466",
+        "504467"
+      ],
+      "track": "scaffold"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1865,
+      "T019_scaffold_groups": 1285,
+      "T019_scaffold_groups_with_catalogue_CID": 1285,
+      "aid": "899",
+      "aid_catalogue_index": 622,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 883,
+      "cohort": "fresh",
+      "exact_catalogue_SMILES_by_CID": 16,
+      "query_CIDs_in_catalogue": 1956,
+      "query_rows": 1957,
+      "same_campaign_catalogue_aids": [
+        "883",
+        "884",
+        "885",
+        "891",
+        "899"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1823,
+      "T019_scaffold_groups": 1343,
+      "T019_scaffold_groups_with_catalogue_CID": 1343,
+      "aid": "914",
+      "aid_catalogue_index": 636,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 914,
+      "cohort": "fresh",
+      "exact_catalogue_SMILES_by_CID": 19,
+      "query_CIDs_in_catalogue": 1878,
+      "query_rows": 1878,
+      "same_campaign_catalogue_aids": [
+        "914",
+        "915"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1833,
+      "T019_scaffold_groups_with_catalogue_CID": 1833,
+      "aid": "2101",
+      "aid_catalogue_index": 1538,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2101,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 7,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2101"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1798,
+      "T019_scaffold_groups_with_catalogue_CID": 1798,
+      "aid": "492947",
+      "aid_catalogue_index": 10344,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 492947,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "492947"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1996,
+      "T019_scaffold_groups": 1754,
+      "T019_scaffold_groups_with_catalogue_CID": 1754,
+      "aid": "995",
+      "aid_catalogue_index": 716,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 995,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 12,
+      "query_CIDs_in_catalogue": 1999,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1454",
+        "995"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1788,
+      "T019_scaffold_groups_with_catalogue_CID": 1788,
+      "aid": "1469",
+      "aid_catalogue_index": 1100,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1469,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 5,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1469",
+        "1479"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1759,
+      "T019_scaffold_groups_with_catalogue_CID": 1758,
+      "aid": "1030",
+      "aid_catalogue_index": 748,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1030,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 12,
+      "query_CIDs_in_catalogue": 1999,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1030"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1807,
+      "T019_scaffold_groups_with_catalogue_CID": 1807,
+      "aid": "2662",
+      "aid_catalogue_index": 1916,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2662,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 9,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2662"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1820,
+      "T019_scaffold_groups_with_catalogue_CID": 1820,
+      "aid": "2675",
+      "aid_catalogue_index": 1928,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2675,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 5,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2675"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1684,
+      "T019_scaffold_groups_with_catalogue_CID": 1684,
+      "aid": "903",
+      "aid_catalogue_index": 626,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 902,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "504706",
+        "902",
+        "903",
+        "904",
+        "924"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1841,
+      "T019_scaffold_groups_with_catalogue_CID": 1841,
+      "aid": "720707",
+      "aid_catalogue_index": 15921,
+      "aid_in_first_60pct_of_pubchem18": false,
+      "campaign": 720707,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 2,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "720707",
+        "720708",
+        "720709",
+        "720711"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1842,
+      "T019_scaffold_groups_with_catalogue_CID": 1842,
+      "aid": "463254",
+      "aid_catalogue_index": 9688,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 927,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "463254",
+        "927"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1833,
+      "T019_scaffold_groups_with_catalogue_CID": 1832,
+      "aid": "1631",
+      "aid_catalogue_index": 1215,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1631,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 1999,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1631",
+        "1634"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1863,
+      "T019_scaffold_groups_with_catalogue_CID": 1863,
+      "aid": "624288",
+      "aid_catalogue_index": 13259,
+      "aid_in_first_60pct_of_pubchem18": false,
+      "campaign": 624287,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 3,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "624287",
+        "624288"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1794,
+      "T019_scaffold_groups_with_catalogue_CID": 1794,
+      "aid": "1458",
+      "aid_catalogue_index": 1090,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1458,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 10,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1458"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1782,
+      "T019_scaffold_groups_with_catalogue_CID": 1782,
+      "aid": "881",
+      "aid_catalogue_index": 605,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 881,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 4,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1452",
+        "881",
+        "887"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1775,
+      "T019_scaffold_groups_with_catalogue_CID": 1774,
+      "aid": "938",
+      "aid_catalogue_index": 660,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 926,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 12,
+      "query_CIDs_in_catalogue": 1999,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "926",
+        "938"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1790,
+      "T019_scaffold_groups_with_catalogue_CID": 1790,
+      "aid": "2549",
+      "aid_catalogue_index": 1847,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2528,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 7,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2528",
+        "2549"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1783,
+      "T019_scaffold_groups_with_catalogue_CID": 1783,
+      "aid": "2147",
+      "aid_catalogue_index": 1566,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 2147,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 5,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "2147"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1996,
+      "T019_scaffold_groups": 1773,
+      "T019_scaffold_groups_with_catalogue_CID": 1773,
+      "aid": "1457",
+      "aid_catalogue_index": 1089,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 1457,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 8,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "1457"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1998,
+      "T019_scaffold_groups": 1744,
+      "T019_scaffold_groups_with_catalogue_CID": 1744,
+      "aid": "925",
+      "aid_catalogue_index": 647,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 925,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 9,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "925"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1845,
+      "T019_scaffold_groups_with_catalogue_CID": 1845,
+      "aid": "624291",
+      "aid_catalogue_index": 13262,
+      "aid_in_first_60pct_of_pubchem18": false,
+      "campaign": 624291,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 5,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "624291"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 2000,
+      "T019_scaffold_groups": 1578,
+      "T019_scaffold_groups_with_catalogue_CID": 1578,
+      "aid": "493208",
+      "aid_catalogue_index": 10547,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 493208,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 0,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "493208"
+      ],
+      "track": "identity"
+    },
+    {
+      "T019_connectivity_ids_with_catalogue_CID": 1999,
+      "T019_scaffold_groups": 1828,
+      "T019_scaffold_groups_with_catalogue_CID": 1828,
+      "aid": "504467",
+      "aid_catalogue_index": 10839,
+      "aid_in_first_60pct_of_pubchem18": true,
+      "campaign": 504466,
+      "cohort": "historical",
+      "exact_catalogue_SMILES_by_CID": 1,
+      "query_CIDs_in_catalogue": 2000,
+      "query_rows": 2000,
+      "same_campaign_catalogue_aids": [
+        "504466",
+        "504467"
+      ],
+      "track": "identity"
+    }
+  ],
+  "limitation": "Catalogue membership and the public time_a cutoff are observable. The exact per-checkpoint activity-row training manifest is unavailable.",
+  "result_status": "exploratory_overlap",
+  "source": "author public PubChem18 catalogue; released hp.json reports pubchem_large/time_a"
+}

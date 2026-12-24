@@ -1,0 +1,490 @@
+{
+  "comparisons": [
+    {
+      "accession": "NP_000760",
+      "aid": "899",
+      "campaign": 883,
+      "cohort": "fresh",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 741,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "AAP88778",
+      "aid": "914",
+      "campaign": 914,
+      "cohort": "fresh",
+      "descriptor_rows": 1953,
+      "query_context_ECFP_matches": 468,
+      "query_rows": 1953,
+      "track": "scaffold"
+    },
+    {
+      "accession": "BAA02545",
+      "aid": "2101",
+      "campaign": 2101,
+      "cohort": "historical",
+      "descriptor_rows": 430,
+      "query_context_ECFP_matches": 71,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_000015",
+      "aid": "492947",
+      "campaign": 492947,
+      "cohort": "historical",
+      "descriptor_rows": 390,
+      "query_context_ECFP_matches": 58,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_002736",
+      "aid": "995",
+      "campaign": 995,
+      "cohort": "historical",
+      "descriptor_rows": 859,
+      "query_context_ECFP_matches": 143,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_001121649",
+      "aid": "1469",
+      "campaign": 1469,
+      "cohort": "historical",
+      "descriptor_rows": 525,
+      "query_context_ECFP_matches": 103,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "AAP35567",
+      "aid": "1030",
+      "campaign": 1030,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 310,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_005924",
+      "aid": "2662",
+      "campaign": 2662,
+      "cohort": "historical",
+      "descriptor_rows": 419,
+      "query_context_ECFP_matches": 52,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_066368",
+      "aid": "2675",
+      "campaign": 2675,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 280,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_000537",
+      "aid": "903",
+      "campaign": 902,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 255,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "O95398",
+      "aid": "720707",
+      "campaign": 720707,
+      "cohort": "historical",
+      "descriptor_rows": 335,
+      "query_context_ECFP_matches": 38,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_004196",
+      "aid": "463254",
+      "campaign": 927,
+      "cohort": "historical",
+      "descriptor_rows": 378,
+      "query_context_ECFP_matches": 47,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_002645",
+      "aid": "1631",
+      "campaign": 1631,
+      "cohort": "historical",
+      "descriptor_rows": 465,
+      "query_context_ECFP_matches": 67,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "P63092",
+      "aid": "624288",
+      "campaign": 624287,
+      "cohort": "historical",
+      "descriptor_rows": 374,
+      "query_context_ECFP_matches": 46,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_059107",
+      "aid": "1458",
+      "campaign": 1458,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 328,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "O15296",
+      "aid": "881",
+      "campaign": 881,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 339,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "AAR07906",
+      "aid": "938",
+      "campaign": 926,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 300,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "2WWY_A",
+      "aid": "2549",
+      "campaign": 2528,
+      "cohort": "historical",
+      "descriptor_rows": 523,
+      "query_context_ECFP_matches": 67,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "2W2I_A",
+      "aid": "2147",
+      "campaign": 2147,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 283,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "P97697",
+      "aid": "1457",
+      "campaign": 1457,
+      "cohort": "historical",
+      "descriptor_rows": 579,
+      "query_context_ECFP_matches": 90,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_000509",
+      "aid": "925",
+      "campaign": 925,
+      "cohort": "historical",
+      "descriptor_rows": 838,
+      "query_context_ECFP_matches": 156,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "P01215",
+      "aid": "624291",
+      "campaign": 624291,
+      "cohort": "historical",
+      "descriptor_rows": 376,
+      "query_context_ECFP_matches": 49,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_004949",
+      "aid": "493208",
+      "campaign": 493208,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 339,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "AAH15051",
+      "aid": "504467",
+      "campaign": 504466,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 219,
+      "query_rows": 2000,
+      "track": "scaffold"
+    },
+    {
+      "accession": "NP_000760",
+      "aid": "899",
+      "campaign": 883,
+      "cohort": "fresh",
+      "descriptor_rows": 1957,
+      "query_context_ECFP_matches": 706,
+      "query_rows": 1957,
+      "track": "identity"
+    },
+    {
+      "accession": "AAP88778",
+      "aid": "914",
+      "campaign": 914,
+      "cohort": "fresh",
+      "descriptor_rows": 1878,
+      "query_context_ECFP_matches": 454,
+      "query_rows": 1878,
+      "track": "identity"
+    },
+    {
+      "accession": "BAA02545",
+      "aid": "2101",
+      "campaign": 2101,
+      "cohort": "historical",
+      "descriptor_rows": 462,
+      "query_context_ECFP_matches": 69,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_000015",
+      "aid": "492947",
+      "campaign": 492947,
+      "cohort": "historical",
+      "descriptor_rows": 401,
+      "query_context_ECFP_matches": 56,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_002736",
+      "aid": "995",
+      "campaign": 995,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 335,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_001121649",
+      "aid": "1469",
+      "campaign": 1469,
+      "cohort": "historical",
+      "descriptor_rows": 596,
+      "query_context_ECFP_matches": 90,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "AAP35567",
+      "aid": "1030",
+      "campaign": 1030,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 294,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_005924",
+      "aid": "2662",
+      "campaign": 2662,
+      "cohort": "historical",
+      "descriptor_rows": 452,
+      "query_context_ECFP_matches": 59,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_066368",
+      "aid": "2675",
+      "campaign": 2675,
+      "cohort": "historical",
+      "descriptor_rows": 484,
+      "query_context_ECFP_matches": 68,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_000537",
+      "aid": "903",
+      "campaign": 902,
+      "cohort": "historical",
+      "descriptor_rows": 592,
+      "query_context_ECFP_matches": 71,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "O95398",
+      "aid": "720707",
+      "campaign": 720707,
+      "cohort": "historical",
+      "descriptor_rows": 371,
+      "query_context_ECFP_matches": 49,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_004196",
+      "aid": "463254",
+      "campaign": 927,
+      "cohort": "historical",
+      "descriptor_rows": 412,
+      "query_context_ECFP_matches": 54,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_002645",
+      "aid": "1631",
+      "campaign": 1631,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 288,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "P63092",
+      "aid": "624288",
+      "campaign": 624287,
+      "cohort": "historical",
+      "descriptor_rows": 424,
+      "query_context_ECFP_matches": 61,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_059107",
+      "aid": "1458",
+      "campaign": 1458,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 303,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "O15296",
+      "aid": "881",
+      "campaign": 881,
+      "cohort": "historical",
+      "descriptor_rows": 792,
+      "query_context_ECFP_matches": 138,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "AAR07906",
+      "aid": "938",
+      "campaign": 926,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 293,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "2WWY_A",
+      "aid": "2549",
+      "campaign": 2528,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 318,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "2W2I_A",
+      "aid": "2147",
+      "campaign": 2147,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 275,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "P97697",
+      "aid": "1457",
+      "campaign": 1457,
+      "cohort": "historical",
+      "descriptor_rows": 632,
+      "query_context_ECFP_matches": 94,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_000509",
+      "aid": "925",
+      "campaign": 925,
+      "cohort": "historical",
+      "descriptor_rows": 957,
+      "query_context_ECFP_matches": 152,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "P01215",
+      "aid": "624291",
+      "campaign": 624291,
+      "cohort": "historical",
+      "descriptor_rows": 402,
+      "query_context_ECFP_matches": 60,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "NP_004949",
+      "aid": "493208",
+      "campaign": 493208,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 289,
+      "query_rows": 2000,
+      "track": "identity"
+    },
+    {
+      "accession": "AAH15051",
+      "aid": "504467",
+      "campaign": 504466,
+      "cohort": "historical",
+      "descriptor_rows": 2000,
+      "query_context_ECFP_matches": 214,
+      "query_rows": 2000,
+      "track": "identity"
+    }
+  ],
+  "context_count_fingerprint_match_is_identity_proxy": true,
+  "context_rows": 216827,
+  "exact_assay_campaign_id_mapping_available": false,
+  "fresh_aid_899_same_protein_training_chembl_ids": [],
+  "fsmol_revision": "92aa95daba3f43863227e65be85a07b4a2ee754f",
+  "fsmol_train_proteins_sha256": "46e77bfe73fedac4631783df38734fefbce388d9cf24aa292eaa5b513627f924"
+}
