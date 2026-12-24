@@ -15,7 +15,7 @@ Current research notes (Korean, updated 2026-12-12):
 - [Research-priority decision, ADR 0003](docs/decisions/0003-molecule-assay-prediction-and-support-selection.md): records the researcher's current priorities; endpoints, label budgets, and new-assay protocols remain open.
 
 1. Read [agent rules](AGENTS.md), the [two-agent workflow](docs/agent-workflow.md), [architecture](docs/architecture.md), [ADR 0002](docs/decisions/0002-reusable-vocabulary-and-retrieval.md), and the [current research-priority decision](docs/decisions/0003-molecule-assay-prediction-and-support-selection.md).
-2. Review [data contracts](docs/specifications/data_contracts.md), [pipeline specifications](docs/specifications/pipelines.md), and [evaluation protocol](docs/specifications/evaluation.md).
+2. Review [data contracts](docs/specifications/data_contracts.md), [pipeline specifications](docs/specifications/pipelines.md), and [evaluation protocol](docs/specifications/evaluation.md). Use the [competitor models and controls](docs/specifications/competitor-baselines.md) when planning or reporting prediction experiments.
 3. Select a ready task from the [backlog](tasks/README.md).
 4. Preserve [baseline identities](manifests/baselines/pcba_handoff.json).
 

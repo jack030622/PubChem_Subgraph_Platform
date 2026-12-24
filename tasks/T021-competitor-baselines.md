@@ -22,3 +22,9 @@ future assay-prediction tasks. Use the T019 follow-up as a worked example.
 ## Evidence
 
 - Scope claimed on the task branch before preparing the reference.
+
+- Added the [competitor model reference](../docs/specifications/competitor-baselines.md) with links from the
+  [evaluation protocol](../docs/specifications/evaluation.md) and
+  [repository entry point](../README.md).
+- The T019 example records the planned comparisons. New baseline results
+  require an experiment run with separate provenance and scoring evidence.
