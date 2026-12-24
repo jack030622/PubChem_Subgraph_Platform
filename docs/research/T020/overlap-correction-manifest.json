@@ -1,0 +1,11 @@
+{
+  "audit_code_sha256": "c9460a310f4f3e310c8f586b30d19cce3b113a9a140a91ba3f1a219c31234e86",
+  "audit_commit": "521bfbf479f5d041e061a1d490109bd257c3f1f4",
+  "command": "python experiments/t020_overlap.py clamp --correction",
+  "corrected_audit_sha256": "530bb711fe3fd8bfbec084855e50d900b1e82f08b8c6959d2ee078ccb2d657fc",
+  "original_audit_sha256": "22b42662283eedafd585ec946870b34d7574311c89e63645b3d7b6e5ce11da42",
+  "prediction_seal_sha256": "9f1c7d03435513be915f579463364c2e6f4340d1e2844058e369f3730e6aa75c",
+  "reason": "T018 molecule identifiers carry a CID prefix; the published PubChem18 catalogue stores integer CIDs.",
+  "scope": "Post-seal catalogue audit only. Reused the frozen verified query ID files; prediction and scoring files were unchanged.",
+  "scoring_manifest_sha256": "8eb04904f90d0de0659931ed91e4f723c473b398034799ba4feac4fa292909ec"
+}

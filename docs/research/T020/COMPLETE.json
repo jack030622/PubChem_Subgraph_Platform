@@ -1,0 +1,23 @@
+{
+  "audited_t019_controls": 1200,
+  "experiment_commit": "cd33f059b7218088a1865480b6081571ef4bf479",
+  "mhnfs_predicted_episodes": 59,
+  "output_sha256": {
+    "Report.md": "a5891f96759ef9089d31f3b061f6901734981ff8b23e403eef0b9f4dc902fdf3",
+    "campaign-ap.csv": "c22982f6b202014c82106704b9be3f32f9eea0d6eaf158b2278cdb2e2b7ed91e",
+    "clamp-overlap-cid-corrected.json": "530bb711fe3fd8bfbec084855e50d900b1e82f08b8c6959d2ee078ccb2d657fc",
+    "episode-ap.csv": "c5896b617dca533174e360e55842df692d577133653346a78fc76b1c2c84ed93",
+    "exclusions.csv": "eeeaa13787c99dddc0177c86ff0e5d05cb7f5a28ba8786839b3b086627c36183",
+    "macro-ap.csv": "a07eeccc601e30a8a8c85a1227fd80bee95f0abf7332295bf101d32dc8456317",
+    "mhnfs-overlap.json": "8d481e91961417afdde78b5cc1b897557d6c882f84117f35c6d8acb277c98839",
+    "model-provenance.json": "afb6dffc8d6be5a356f43845d7976611ed1ca4d53e6d34461e31cc7d5e778eaf",
+    "overlap-correction-manifest.json": "d31111c2dcc995ba47e09f9f1ad68d043f52707c96c6b29c39efcde0d936ee1a",
+    "paired-ap.csv": "492fcf1290398872538cea84612d5e0c7bd7708f1b959fee775ad54fb50fed2a",
+    "run_config.json": "f5a5537bf4432cbd13464f5d63c1a0b233d0c22d15391d3bf8ff82b5cfe71118",
+    "scoring-manifest.json": "8eb04904f90d0de0659931ed91e4f723c473b398034799ba4feac4fa292909ec"
+  },
+  "prediction_references": 2219,
+  "prediction_seal_sha256": "9f1c7d03435513be915f579463364c2e6f4340d1e2844058e369f3730e6aa75c",
+  "run": "T020-20261224",
+  "status": "complete"
+}
