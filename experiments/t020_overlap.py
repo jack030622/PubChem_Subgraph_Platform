@@ -22,7 +22,7 @@ def queries(inputs):
     return result
 
 
-def clamp(inputs):
+def clamp(inputs, correction=False):
     metadata = NEW / "upstream" / "clamp-assets" / "pubchem18-metadata"
     census_file = OLD / "pcba_census.json"
     assert check(census_file, design()["data"]["census"])
@@ -36,11 +36,15 @@ def clamp(inputs):
     cids = set(pd.read_parquet(paths[1], columns=["CID"]).CID.astype(str))
     join = pd.read_parquet(paths[2], columns=["CID", "CanonicalSMILES"])
     published_smiles = join.set_index(join.CID.astype(str)).CanonicalSMILES
+    # T018 stores CID-prefixed identifiers; PubChem18 stores integer CIDs.
+    normalized_cids = structures.cid.str.replace(r"(?i)^CID", "", regex=True)
+    assert normalized_cids.str.fullmatch(r"[0-9]+").all()
     comparison = []
     for (track, cohort, aid), ids in queries(inputs).items():
         sub = structures.iloc[ids]
-        overlaps = sub.cid.isin(cids)
-        exact = sub.cid.map(published_smiles).eq(sub.smiles)
+        query_cids = normalized_cids.iloc[ids]
+        overlaps = query_cids.isin(cids)
+        exact = query_cids.map(published_smiles).eq(sub.smiles)
         matches = sub[overlaps]
         scaffolds = np.where(sub.scaffold.eq(""), "ACYCLIC:" + sub.identity, sub.scaffold)
         matching_groups = set(scaffolds[overlaps.to_numpy()])
@@ -55,7 +59,8 @@ def clamp(inputs):
                            "T019_scaffold_groups": len(set(scaffolds)),
                            "T019_scaffold_groups_with_catalogue_CID": len(matching_groups),
                            "T019_connectivity_ids_with_catalogue_CID": int(matches.identity.nunique())})
-    save(NEW / "clamp-overlap.json",
+    name = "clamp-overlap-cid-corrected.json" if correction else "clamp-overlap.json"
+    save(NEW / name,
          {"result_status": "exploratory_overlap",
           "source": "author public PubChem18 catalogue; released hp.json reports pubchem_large/time_a",
           "limitation": "Catalogue membership and the public time_a cutoff are observable. The exact "
@@ -114,5 +119,13 @@ def mhnfs(inputs):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model", choices=("clamp", "mhnfs"))
+    parser.add_argument("--correction", action="store_true", help="write a new CID audit for an already sealed run")
     args = parser.parse_args()
-    {"clamp": clamp, "mhnfs": mhnfs}[args.model](Inputs())
+    if args.model == "clamp":
+        if args.correction != (NEW / "prediction-seal.json").exists():
+            parser.error("use --correction only after sealing")
+        clamp(Inputs(), correction=args.correction)
+    else:
+        if args.correction:
+            parser.error("the correction applies to the CLAMP CID audit")
+        mhnfs(Inputs())
