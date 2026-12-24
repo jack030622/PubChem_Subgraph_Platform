@@ -2,6 +2,8 @@
 
 Register dataset snapshot, task, split hash, fit scope, retrieval corpus, label masks, metrics, selection policy, seeds, and resource budget before each experiment.
 
+Use the [competitor model reference](competitor-baselines.md) to select condition-matched literature comparators and simple controls. Record each comparator's input access, observation budget, and eligibility in the task evidence.
+
 | Task | Holdout unit | Allowed evidence |
 | --- | --- | --- |
 | Phase 1: known molecule, known assay | hold out observed molecule-AID edges under an explicit access mask | only other declared observed edges; no copy of the held-out result |
